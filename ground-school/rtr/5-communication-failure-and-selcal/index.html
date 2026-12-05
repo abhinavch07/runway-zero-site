@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Communication Failure and SELCAL: DGCA CPL RTR (A) Part 1 and Part 2 notes, Module 5</title>
+    <meta name="description" content="Free DGCA CPL RTR (A) Part 1 and Part 2 notes, Module 5: What to do when two-way contact fails: trying other frequencies and relays, blind transmissions…" />
+    <link rel="canonical" href="https://www.runwayzero.in/ground-school/rtr/5-communication-failure-and-selcal/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Runway Zero" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="https://www.runwayzero.in/ground-school/rtr/5-communication-failure-and-selcal/" />
+    <meta property="og:title" content="Communication Failure and SELCAL: DGCA CPL RTR (A) Part 1 and Part 2 notes, Module 5" />
+    <meta property="og:description" content="Free DGCA CPL RTR (A) Part 1 and Part 2 notes, Module 5: What to do when two-way contact fails: trying other frequencies and relays, blind transmissions…" />
+    <meta property="og:image" content="https://www.runwayzero.in/img/share/ground.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Communication Failure and SELCAL: DGCA CPL RTR (A) Part 1 and Part 2 notes, Module 5" />
+    <meta name="twitter:image" content="https://www.runwayzero.in/img/share/ground.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f6f4ee" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <script>
+      try { if (localStorage.getItem("runway-zero-theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}
+    </script>
+    <link rel="stylesheet" crossorigin href="/assets/pwa-BabgPCBS.css">
+    <link rel="stylesheet" crossorigin href="/assets/style-C8KzV-Kl.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ground School","item":"https://www.runwayzero.in/ground-school.html"},{"@type":"ListItem","position":2,"name":"RTR (A) Part 1 and Part 2","item":"https://www.runwayzero.in/ground-school/rtr/"},{"@type":"ListItem","position":3,"name":"Communication Failure and SELCAL","item":"https://www.runwayzero.in/ground-school/rtr/5-communication-failure-and-selcal/"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Communication Failure and SELCAL (DGCA CPL RTR (A) Part 1 and Part 2, Module 5)","description":"Free DGCA CPL RTR (A) Part 1 and Part 2 notes, Module 5: What to do when two-way contact fails: trying other frequencies and relays, blind transmissions…","url":"https://www.runwayzero.in/ground-school/rtr/5-communication-failure-and-selcal/","inLanguage":"en-IN","isAccessibleForFree":true,"learningResourceType":"Study notes","educationalLevel":"Commercial Pilot Licence","teaches":["When the aircraft cannot make contact","Receiver failure","When the ground station cannot reach an aircraft","Flying on after a radio failure","SELCAL","Remember for the exam"],"provider":{"@type":"Organization","name":"Runway Zero","url":"https://www.runwayzero.in/"}}</script>
+  </head>
+  <body class="welcome rz-paper">
+    <header class="w-top">
+      <a class="w-brand" href="/">Runway Zero</a>
+      <button class="w-menu-btn" id="w-menu-btn" type="button" aria-expanded="false" aria-controls="w-nav">Menu</button>
+      <nav aria-label="Page" id="w-nav">
+        <a href="/ground-school.html" aria-current="page">Ground School</a>
+        <a href="/#cockpit">Cockpit trainer</a>
+        <a href="/guides/">Guides</a>
+        <a href="/dgca-notices/" data-notices-latest="2026-11-26">DGCA notices</a>
+        <a href="/flight-computer.html">Flight computer</a>
+        <button class="rz-theme-btn rz-install-btn" id="rz-install" type="button" hidden>Install app</button>
+        <button class="rz-theme-btn" id="rz-theme" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main class="gs-main">
+      <nav class="gs-crumbs" aria-label="You are here"><a href="/ground-school.html">Ground School</a> <i>/</i> <a href="/ground-school/rtr/">RTR (A) Part 1 and Part 2</a> <i>/</i> <span>Module 5</span></nav>
+      <section class="gs-head gs-head-mod">
+        <p class="gs-kicker">DGCA CPL RTR (A) Part 1 and Part 2 · Module 5</p>
+        <h1>Communication Failure and SELCAL</h1>
+        <p class="gs-share"><a class="gs-share-wa" href="https://wa.me/?text=Communication%20Failure%20and%20SELCAL%3A%20DGCA%20CPL%20RTR%20(A)%20Part%201%20and%20Part%202%20notes%2C%20Module%205%2C%20free%20on%20Runway%20Zero%3A%0Ahttps%3A%2F%2Fwww.runwayzero.in%2Fground-school%2Frtr%2F5-communication-failure-and-selcal%2F" target="_blank" rel="noopener" data-share="whatsapp"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Share on WhatsApp</a><button type="button" class="gs-share-btn" data-share="native" hidden>Share</button><button type="button" class="gs-share-btn" data-share="copy">Copy link</button></p>
+      </section>
+      <nav class="gs-tabs" aria-label="Module parts"><a href="/ground-school/rtr/5-communication-failure-and-selcal/" aria-current="page">Notes</a><a href="/ground-school.html#/rtr/5/slides">Slides</a><a href="/ground-school.html#/rtr/5/practice">Practice (22)</a><a href="/ground-school.html#/rtr/5/cards">Flashcards (10)</a></nav>
+      <div class="gs-notes">
+        <aside class="gs-toc"><h4>In this module</h4><ol><li><a href="#sec-air">When the aircraft cannot make contact</a></li><li><a href="#sec-rx">Receiver failure</a></li><li><a href="#sec-ground">When the ground station cannot reach an aircraft</a></li><li><a href="#sec-rules">Flying on after a radio failure</a></li><li><a href="#sec-selcal">SELCAL</a></li><li><a href="#sec-exam">Remember for the exam</a></li><li><a href="#quick-revision">Quick revision</a></li><li><a href="#sample-questions">Sample questions</a></li></ol></aside>
+        <article class="gs-article">
+          <p class="gs-summary">What to do when two-way contact fails: trying other frequencies and relays, blind transmissions, receiver failure, the ground station's actions, squawk 7600 and the flight rules for VMC and IMC. Then SELCAL: four tone codes, checks before going on HF, and replying to a call.</p>
+          <section id="sec-air"><h2>When the aircraft cannot make contact</h2><ul><li>Try <b>another frequency</b> for the route, or the previous station.</li><li>Ask <b>another aircraft</b> or station to <b>relay</b> your message.</li><li>Keep <b>listening</b> on the frequency for calls to you.</li><li>If all this fails, send the message <b>twice</b> on the frequency in use, starting with <b>TRANSMITTING BLIND</b>. On a network, send it on the primary and secondary frequencies.</li><li>Before changing frequency, say which frequency you are changing to.</li></ul></section>
+          <section id="sec-rx"><h2>Receiver failure</h2><p>Here the pilot can still <b>talk</b> but cannot <b>hear</b>. The pilot:</p><ul><li>Sends reports at the <b>scheduled times or positions</b>, starting with <b>TRANSMITTING BLIND DUE TO RECEIVER FAILURE</b>.</li><li>Sends the message, then <b>repeats it in full</b>.</li><li>Gives the <b>time of the next</b> intended transmission.</li><li>States the <b>intentions</b> for the rest of the flight.</li><li>Sets the transponder to <b>7600</b>.</li></ul></section>
+          <section id="sec-ground"><h2>When the ground station cannot reach an aircraft</h2><ul><li>The ATS unit asks <b>other stations or aircraft</b> to relay, and calls on other frequencies the aircraft may be using.</li><li>If that fails, it sends <b>blind</b>, normally twice. ATC <b>clearances</b> are not sent blind unless the pilot has asked for it.</li><li>At an aerodrome, the tower can use <b>light signals</b>.</li></ul></section>
+          <section id="sec-rules"><h2>Flying on after a radio failure</h2><div class="gs-tablewrap"><table><caption>The full rules are in Air Regulations, Module 8.</caption><thead><tr><th>Situation</th><th>What the pilot does</th></tr></thead><tbody><tr><td><b>In VMC</b></td><td>Keep flying in <b>VMC</b>, <b>land at the nearest suitable aerodrome</b>, and report arrival to ATC by the quickest means</td></tr><tr><td><b>In IMC</b>, no radar in use</td><td>Keep the last assigned <b>speed and level</b> (or the minimum flight altitude if higher) for <b>20 minutes</b> after failing to report over a compulsory reporting point, then follow the flight plan</td></tr><tr><td><b>In IMC</b>, radar in use</td><td>Keep the last <b>speed and level</b> for <b>7 minutes</b> after the latest of: reaching the last level, setting <b>7600</b>, or missing a report. Then follow the flight plan</td></tr></tbody></table></div></section>
+          <section id="sec-selcal"><h2>SELCAL</h2><ul><li><b>Selective calling</b> lets a ground station call one aircraft by sending a <b>code of four audio tones</b>, so the crew need not listen to the speaker all the time. It is used mainly on <b>HF</b>, and also on VHF.</li><li>The call takes about <b>2 seconds</b>. A <b>decoder</b> in the aircraft recognises its own code and works a <b>light and/or chime</b> in the cockpit.</li><li>Codes use the letters <b>A to S</b>, leaving out <b>I, N and O</b>. A code is <b>two pairs</b> of letters, each pair in <b>alphabetical order</b>, with <b>no letter repeated</b>: for example <b>AB-CD</b>.</li><li>The SELCAL code goes in the <b>flight plan</b> (Item 18, <b>SEL/</b>). The <b>operator</b> makes sure the ground stations know which code goes with which call sign.</li><li>Before leaving VHF cover for HF, the pilot asks the HF station for a <b>SELCAL check</b>, normally on the <b>secondary</b> frequency first, then the <b>primary</b>.</li><li>On being called by SELCAL, the pilot answers with the <b>call sign</b> and '<b>GO AHEAD</b>'.</li><li>If SELCAL fails, tell the stations and keep a <b>continuous listening watch</b>. If an aircraft does not answer <b>two</b> SELCAL calls on the primary and <b>two</b> on the secondary frequency, the station goes back to <b>voice</b> calling.</li></ul></section>
+          <section id="sec-exam"><h2>Remember for the exam</h2><aside class="gs-remember"><h4>Remember for the exam</h4><ul><li>No contact: other frequencies, <b>relay</b>, then <b>TRANSMITTING BLIND</b> sent <b>twice</b>.</li><li>Receiver failure: <b>TRANSMITTING BLIND DUE TO RECEIVER FAILURE</b>, send and <b>repeat</b>, give time of next call and intentions, squawk <b>7600</b>.</li><li>VMC: stay VMC, land at nearest suitable aerodrome. IMC: <b>20 min</b> (no radar), <b>7 min</b> (radar), then flight plan.</li><li>SELCAL: <b>4 tones</b>, about <b>2 s</b>, letters <b>A to S</b> without <b>I, N, O</b>, e.g. <b>AB-CD</b>. In flight plan as <b>SEL/</b>.</li><li>Answer a SELCAL call with call sign and <b>GO AHEAD</b>. Unanswered after <b>2 + 2</b> calls: voice.</li></ul></aside></section>
+          <section id="quick-revision">
+            <h2>Quick revision</h2>
+            <p>The 4 revision slides for this module, as a list.</p>
+            <h3>No contact</h3><ul><li>Try other frequencies</li><li>Ask for a relay</li><li><b>TRANSMITTING BLIND</b>, sent twice</li><li>Say which frequency you change to</li></ul><h3>Receiver failure</h3><ul><li>TRANSMITTING BLIND DUE TO RECEIVER FAILURE</li><li>Send, then repeat</li><li>Time of next call, intentions</li><li>Squawk <b>7600</b></li></ul><h3>After a radio failure</h3><ul><li>VMC: land at nearest suitable aerodrome</li><li>IMC no radar: <b>20 min</b></li><li>IMC radar: <b>7 min</b></li><li>Then the flight plan</li></ul><h3>SELCAL</h3><ul><li>Four tones, about 2 s</li><li>Letters A to S, no I, N, O</li><li>Pairs in order: <b>AB-CD</b></li><li>Reply: call sign, GO AHEAD</li></ul>
+          </section>
+          <section id="sample-questions">
+            <h2>Sample questions</h2>
+            <p>5 of the 22 practice questions for this module. Tap "Show answer" to check yourself.</p>
+            <ol class="gs-samples"><li class="gs-sample">
+          <p class="gs-sample-q"><b>Q1.</b> A pilot cannot make contact on the assigned frequency. The first thing to try is:</p>
+          
+          <ol class="gs-sample-opts" type="A"><li>Squawk 7700</li><li>Another suitable frequency, or a relay through another aircraft</li><li>Land at once</li><li>Switch off the radio</li></ol>
+          <details><summary>Show answer</summary>
+            <p><b>Answer: B.</b> Blind transmission comes only after these fail.</p>
+            
+          </details>
+        </li><li class="gs-sample">
+          <p class="gs-sample-q"><b>Q2.</b> The transponder code for radio communication failure is:</p>
+          
+          <ol class="gs-sample-opts" type="A"><li>7700</li><li>7600</li><li>7500</li><li>7000</li></ol>
+          <details><summary>Show answer</summary>
+            <p><b>Answer: B.</b> 7700 is an emergency, 7500 unlawful interference.</p>
+            
+          </details>
+        </li><li class="gs-sample">
+          <p class="gs-sample-q"><b>Q3.</b> When the ground station cannot reach an aircraft, it should first:</p>
+          
+          <ol class="gs-sample-opts" type="A"><li>Send a clearance blind</li><li>Ask other stations or aircraft to relay</li><li>Start search and rescue</li><li>Close the frequency</li></ol>
+          <details><summary>Show answer</summary>
+            <p><b>Answer: B.</b> Blind sending comes after.</p>
+            
+          </details>
+        </li><li class="gs-sample">
+          <p class="gs-sample-q"><b>Q4.</b> Which letters are NOT used in SELCAL codes?</p>
+          
+          <ol class="gs-sample-opts" type="A"><li>I, N and O</li><li>A, B and C</li><li>Q, R and S</li><li>X, Y and Z</li></ol>
+          <details><summary>Show answer</summary>
+            <p><b>Answer: A.</b> Letters A to S are used, without I, N, O.</p>
+            
+          </details>
+        </li><li class="gs-sample">
+          <p class="gs-sample-q"><b>Q5.</b> Where is an aircraft's SELCAL code shown in the flight plan?</p>
+          
+          <ol class="gs-sample-opts" type="A"><li>Item 18 as SEL/</li><li>Item 7</li><li>Item 10 only</li><li>It is not shown</li></ol>
+          <details><summary>Show answer</summary>
+            <p><b>Answer: A.</b> So ATS units know the code.</p>
+            
+          </details>
+        </li></ol>
+          </section>
+          <div class="gs-done">
+            <a class="w-btn w-btn-main" href="/ground-school.html#/rtr/5/practice">Practise all 22 questions</a>
+            <a class="w-btn w-btn-quiet" href="/ground-school.html#/rtr/5/slides">Revise with 4 slides</a>
+          </div>
+          <nav class="gs-prevnext" aria-label="Other modules">
+            <a href="/ground-school/rtr/4-distress-and-urgency-communications/">← Module 4: Distress and Urgency Communications</a>
+            <a href="/ground-school/rtr/6-message-priority-q-codes-atis-volmet-and-met-reports/">Module 6: Message Priority, Q Codes, ATIS, VOLMET and Met Reports →</a>
+          </nav>
+        </article>
+      </div>
+      <p class="gs-notice"><b>For learning only.</b> Written in our own words from the DGCA syllabus (CAR Section 7, Series B, Part IV). Questions are our own practice questions, not real exam papers. Found a mistake? <a href="/feedback.html">Tell us here</a>.</p>
+    </main>
+
+    <footer class="w-foot">
+      <span>Runway Zero</span>
+      <a href="/glossary.html">Glossary</a>
+      <a href="/lessons/">All lessons</a>
+      <a href="/guides/">Guides</a>
+      <a href="/feedback.html">Send feedback or report a mistake</a>
+    </footer>
+    <script>
+      // Dark mode and the phone menu, without the app.
+      (function () {
+        var r = document.documentElement, t = document.getElementById("rz-theme");
+        function label() { t.textContent = r.dataset.theme === "dark" ? "Light mode" : "Dark mode"; }
+        t.addEventListener("click", function () {
+          if (r.dataset.theme === "dark") delete r.dataset.theme; else r.dataset.theme = "dark";
+          try { localStorage.setItem("runway-zero-theme", r.dataset.theme === "dark" ? "dark" : "light"); } catch (e) {}
+          label();
+        });
+        label();
+        var top = document.querySelector(".w-top"), b = document.getElementById("w-menu-btn");
+        function fit() { top.classList.remove("compact"); if (innerWidth > 760 && top.scrollWidth > top.clientWidth + 1) top.classList.add("compact"); }
+        fit(); addEventListener("resize", fit); if (document.fonts) document.fonts.ready.then(fit);
+        function open(o) { top.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); b.textContent = o ? "Close" : "Menu"; }
+        b.addEventListener("click", function (e) { e.stopPropagation(); open(!top.classList.contains("open")); });
+        document.addEventListener("click", function (e) { if (!top.contains(e.target)) open(false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") open(false); });
+        // Share row: the phone's own share sheet where there is one, copy link, and a count of shares.
+        var sh = document.querySelector(".gs-share");
+        if (sh) {
+          var nat = sh.querySelector('[data-share="native"]'), cp = sh.querySelector('[data-share="copy"]');
+          var info = { title: document.title, url: location.href.split("#")[0] };
+          var counted = function (how) { try { window.goatcounter && window.goatcounter.count({ path: "share-" + how + location.pathname, title: "Shared (" + how + ")", event: true }); } catch (e) {} };
+          if (navigator.share) { nat.hidden = false; nat.addEventListener("click", function () { navigator.share(info).then(function () { counted("native"); }).catch(function () {}); }); }
+          cp.addEventListener("click", function () {
+            var done = function () { cp.textContent = "Link copied"; setTimeout(function () { cp.textContent = "Copy link"; }, 2000); counted("copy"); };
+            if (navigator.clipboard) navigator.clipboard.writeText(info.url).then(done, function () {}); else { window.prompt("Copy this link", info.url); }
+          });
+          sh.querySelector('[data-share="whatsapp"]').addEventListener("click", function () { counted("whatsapp"); });
+        }
+        // Offline worker and the "Install app" button (see src/shell/pwa.ts).
+        if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(function () {});
+        var ib = document.getElementById("rz-install"), offer = null;
+        window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); offer = e; ib.hidden = false; });
+        ib.addEventListener("click", function () { if (offer) { offer.prompt(); offer = null; ib.hidden = true; } });
+        window.addEventListener("appinstalled", function () { ib.hidden = true; });
+      })();
+    </script>
+    <script data-goatcounter="https://runwayzero.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+      // NEW badge on the DGCA notices tab (scripts/pages/notices.ts).
+      (function () {
+        var tabs = document.querySelectorAll("a[data-notices-latest]");
+        if (!tabs.length) return;
+        var latest = tabs[0].getAttribute("data-notices-latest"), key = "runway-zero-notices-seen", seen = "";
+        try { seen = localStorage.getItem(key) || ""; } catch (e) {}
+        if (location.pathname.indexOf("/dgca-notices/") === 0) { try { localStorage.setItem(key, latest); } catch (e) {} return; }
+        var age = (Date.now() - new Date(latest + "T00:00:00+05:30").getTime()) / 864e5;
+        if (age > 3 || seen >= latest) return;
+        tabs.forEach(function (a) { a.classList.add("rz-has-new"); a.insertAdjacentHTML("beforeend", ' <span class="rz-new" aria-label="new notices">NEW</span>'); });
+        var m = document.getElementById("w-menu-btn"); if (m) m.classList.add("rz-has-new");
+      })();
+    </script>
+  </body>
+</html>
