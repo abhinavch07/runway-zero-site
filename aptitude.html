@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Free cadet pilot aptitude test practice (ADAPT-style) · Runway Zero</title>
+    <meta name="description" content="Free practice for cadet pilot aptitude tests like ADAPT, used in IndiGo cadet selection: maths, physics, English, reasoning, co-ordination, multitasking, flight test and the questionnaire." />
+    <link rel="canonical" href="https://www.runwayzero.in/aptitude.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Runway Zero" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="https://www.runwayzero.in/aptitude.html" />
+    <meta property="og:title" content="Free cadet pilot aptitude test practice (ADAPT-style) · Runway Zero" />
+    <meta property="og:description" content="Free practice for cadet pilot aptitude tests like ADAPT, used in IndiGo cadet selection: maths, physics, English, reasoning, co-ordination, multitasking, flight test and the questionnaire." />
+    <meta property="og:image" content="https://www.runwayzero.in/img/share/ground.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Free cadet pilot aptitude test practice" />
+    <meta name="twitter:image" content="https://www.runwayzero.in/img/share/ground.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f6f4ee" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <script>
+      // Apply the saved theme before the page paints. Light is the default.
+      try { if (localStorage.getItem("runway-zero-theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/aptitude-e6UjIX9r.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/analytics-OatvUVQ2.js">
+    <link rel="modulepreload" crossorigin href="./assets/pwa-BwCemxiu.js">
+    <link rel="stylesheet" crossorigin href="./assets/pwa-BMlp6pi6.css">
+    <link rel="stylesheet" crossorigin href="./assets/aptitude-1t-cd2rl.css">
+  </head>
+  <body class="welcome rz-paper ap-page">
+    <header class="w-top">
+      <a class="w-brand" href="./">Runway Zero</a>
+      <button class="w-menu-btn" id="w-menu-btn" type="button" aria-expanded="false" aria-controls="w-nav">Menu</button>
+      <nav aria-label="Page" id="w-nav">
+        <a href="ground-school.html">Ground School</a>
+        <a href="aptitude.html" aria-current="page">Cadet aptitude</a>
+        <a href="/#cockpit">Cockpit trainer</a>
+        <a href="guides/">Guides</a>
+        <a href="dgca-notices/" data-notices-latest="2026-11-26">DGCA notices</a>
+        <a href="flight-computer.html">Flight computer</a>
+        <button class="rz-theme-btn rz-install-btn" id="rz-install" type="button" hidden>Install app</button>
+        <button class="rz-theme-btn" id="rz-theme" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main class="ap-main">
+      <div class="ap-intro">
+        <p class="ap-kicker">Free practice for cadet pilot selection</p>
+        <h1>Cadet pilot aptitude practice</h1>
+        <p class="ap-lead">Airline cadet programmes start with an online aptitude test. IndiGo's uses ADAPT. Practise every kind of test it includes, free, on a computer or a phone. Your results stay on this device.</p>
+        <p class="ap-small">New to this? Read <a href="guides/indigo-cadet-adapt-test/">the ADAPT test explained</a>.</p>
+      </div>
+      <div id="ap-hub"></div>
+      <div id="ap-stage" hidden></div>
+      <p class="ap-note">Runway Zero's practice tests are our own, written and built independently. They are not the ADAPT tests and are not affiliated with, or endorsed by, Symbiotics Ltd, IndiGo or any airline or training school. Real test content, timings and scoring vary by programme. A good score here does not predict selection. Spotted a mistake? <a href="feedback.html">Tell us here</a>.</p>
+    </main>
+
+    <footer class="w-foot">
+      <span>Runway Zero</span>
+      <a href="/glossary.html">Glossary</a>
+      <a href="/lessons/">All lessons</a>
+      <a href="/guides/">Guides</a>
+      <a href="feedback.html">Send feedback or report a problem</a>
+    </footer>
+
+  <script>
+      // NEW badge on the DGCA notices tab (scripts/pages/notices.ts).
+      (function () {
+        var tabs = document.querySelectorAll("a[data-notices-latest]");
+        if (!tabs.length) return;
+        var latest = tabs[0].getAttribute("data-notices-latest"), key = "runway-zero-notices-seen", seen = "";
+        try { seen = localStorage.getItem(key) || ""; } catch (e) {}
+        if (location.pathname.indexOf("/dgca-notices/") === 0) { try { localStorage.setItem(key, latest); } catch (e) {} return; }
+        var age = (Date.now() - new Date(latest + "T00:00:00+05:30").getTime()) / 864e5;
+        if (age > 3 || seen >= latest) return;
+        tabs.forEach(function (a) { a.classList.add("rz-has-new"); a.insertAdjacentHTML("beforeend", ' <span class="rz-new" aria-label="new notices">NEW</span>'); });
+        var m = document.getElementById("w-menu-btn"); if (m) m.classList.add("rz-has-new");
+      })();
+    </script>
+  </body>
+</html>
