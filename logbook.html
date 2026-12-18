@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Free pilot logbook online (DGCA-style columns) · Runway Zero</title>
+    <meta name="description" content="Free online pilot logbook for student pilots in India: log flights and simulator time, see PIC, dual, night and instrument totals, and print DGCA-style pages and summaries. Saved on your device." />
+    <link rel="canonical" href="https://www.runwayzero.in/logbook.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Runway Zero" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="https://www.runwayzero.in/logbook.html" />
+    <meta property="og:title" content="Free pilot logbook online (DGCA-style columns) · Runway Zero" />
+    <meta property="og:description" content="Free online pilot logbook for student pilots in India: log flights and simulator time, see PIC, dual, night and instrument totals, and print DGCA-style pages and summaries. Saved on your device." />
+    <meta property="og:image" content="https://www.runwayzero.in/img/share/ground.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Free pilot logbook online" />
+    <meta name="twitter:image" content="https://www.runwayzero.in/img/share/ground.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f6f4ee" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <script>
+      // Apply the saved theme before the page paints. Light is the default.
+      try { if (localStorage.getItem("runway-zero-theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/logbook-CnaJF3F3.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/analytics-D9ZfLQrH.js">
+    <link rel="modulepreload" crossorigin href="./assets/pwa-Dy4XSyM8.js">
+    <link rel="stylesheet" crossorigin href="./assets/pwa-CjUqLueR.css">
+    <link rel="stylesheet" crossorigin href="./assets/logbook-BtgaR-0P.css">
+  </head>
+  <body class="welcome rz-paper lb-page">
+    <header class="w-top">
+      <a class="w-brand" href="./">Runway Zero</a>
+      <button class="w-menu-btn" id="w-menu-btn" type="button" aria-expanded="false" aria-controls="w-nav">Menu</button>
+      <nav aria-label="Page" id="w-nav">
+        <a href="ground-school.html">Ground School</a>
+        <a href="aptitude.html">Cadet aptitude</a>
+        <a href="/#cockpit">Cockpit trainer</a>
+        <a href="guides/">Guides</a>
+        <a href="dgca-notices/" data-notices-latest="2026-12-18">DGCA notices</a>
+        <a href="flight-computer.html">Flight computer</a>
+        <button class="rz-theme-btn rz-install-btn" id="rz-install" type="button" hidden>Install app</button>
+        <button class="rz-theme-btn" id="rz-theme" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+        <main class="lb-main">
+      <div class="lb-intro">
+        <p class="lb-kicker">Free for student pilots</p>
+        <h1>Pilot logbook</h1>
+        <p class="lb-lead">Log your flights and simulator sessions, see your PIC, dual, night and instrument totals, and print logbook pages and summaries in DGCA-style columns.</p>
+        <p class="lb-warn"><b>Saved only in this browser, on this device.</b> Nothing is sent to us. Clearing your browser data deletes it, so export a CSV backup after every few flights. This does not replace your official logbook or eGCA records.</p>
+      </div>
+      <p id="lb-msg" class="lb-msg" role="status" hidden></p>
+      <section class="lb-stats" id="lb-stats" aria-label="Totals"></section>
+      <div class="lb-bar">
+        <button class="w-btn w-btn-main" id="lb-add-air" type="button">Add a flight</button>
+        <button class="w-btn w-btn-quiet" id="lb-add-sim" type="button">Add a simulator session</button>
+        <span class="lb-gap"></span>
+        <button class="w-btn w-btn-quiet" id="lb-export" type="button">Export CSV</button>
+        <button class="w-btn w-btn-quiet" id="lb-import" type="button">Import CSV</button>
+        <input type="file" id="lb-file" accept=".csv,text/csv" hidden />
+      </div>
+
+      <div class="lb-form-wrap" id="lb-form-wrap" hidden>
+        <form id="lb-form" class="lb-form" novalidate>
+          <h2 id="lb-form-title">Add a flight</h2>
+          <div class="lb-grid">
+            <label>Date (UTC)<input name="date" type="date" required /></label>
+            <label><span class="lb-air">Aircraft type</span><span class="lb-sim">Simulator or device type</span><input name="type" list="lb-types" placeholder="C172, DA42, A320" maxlength="40" /></label>
+            <label><span class="lb-air">Registration</span><span class="lb-sim">Device name</span><input name="reg" list="lb-regs" placeholder="VT-ABC" maxlength="20" /></label>
+            <label class="lb-air">Engines<select name="engine"><option value="SE">Single engine</option><option value="ME">Multi engine</option></select></label>
+            <label>Your function<select name="fn"><option value="DUAL">Dual (under instruction)</option><option value="PIC">PIC (including solo)</option><option value="CO">Co-pilot</option><option value="P1US">P1 (U/S)</option><option value="UT">U/T (under training)</option></select></label>
+            <label class="lb-air">From<input name="from" placeholder="VIDP" maxlength="12" /></label>
+            <label class="lb-air">To<input name="to" placeholder="VIAR" maxlength="12" /></label>
+            <label class="lb-air">Off-block (UTC)<input name="off" type="time" /></label>
+            <label class="lb-air">On-block (UTC)<input name="on" type="time" /></label>
+            <label>Total time<input name="total" inputmode="decimal" placeholder="1:30" /></label>
+            <label class="lb-air">Night<span class="lb-inline"><input name="night" inputmode="decimal" placeholder="0:00" /><button type="button" id="lb-allnight">All</button></span></label>
+            <label class="lb-air">Instrument, actual<input name="ifAct" inputmode="decimal" placeholder="0:00" /></label>
+            <label>Instrument, simulated<input name="ifSim" inputmode="decimal" placeholder="0:00" /></label>
+            <label class="lb-air">Landings by day<input name="ldgDay" type="number" min="0" max="99" /></label>
+            <label class="lb-air">Landings at night<input name="ldgNight" type="number" min="0" max="99" /></label>
+            <label class="lb-check lb-air"><input name="xc" type="checkbox" /> Cross-country flight</label>
+            <label class="lb-check"><input name="instr" type="checkbox" /> I was the instructor</label>
+            <label class="lb-wide">Remarks<input name="remarks" maxlength="200" placeholder="Exercise, instructor, skill test, endorsement" /></label>
+          </div>
+          <p class="lb-hint">Times as hours and minutes (1:30) or decimal hours (1.5). Block times fill in the total. Night and instrument time are part of the total, not added to it.</p>
+          <p class="lb-err" id="lb-form-err" role="alert" hidden></p>
+          <div class="lb-bar"><button class="w-btn w-btn-main" type="submit">Save</button><button class="w-btn w-btn-quiet" type="button" id="lb-cancel">Cancel</button></div>
+        </form>
+        <datalist id="lb-types"></datalist><datalist id="lb-regs"></datalist>
+      </div>
+
+      <section class="lb-listwrap"><h2>Entries</h2><div id="lb-list"></div></section>
+
+      <section class="lb-printbox">
+        <h2>Print or save as PDF</h2>
+        <div class="lb-grid lb-holder">
+          <label>Your name<input id="lb-h-name" maxlength="60" /></label>
+          <label>Licence type<input id="lb-h-licType" maxlength="20" placeholder="SPL, PPL, CPL" /></label>
+          <label>Licence number<input id="lb-h-licNo" maxlength="30" /></label>
+        </div>
+        <div class="lb-bar">
+          <button class="w-btn w-btn-main" id="lb-print-pages" type="button">Print logbook pages</button>
+          <label class="lb-inline-label">Summary by <select id="lb-sum-by"><option value="month">month</option><option value="year">year</option><option value="type">aircraft</option></select></label>
+          <button class="w-btn w-btn-quiet" id="lb-print-sum" type="button">Print summary</button>
+        </div>
+        <p class="lb-hint">Pages use the DGCA column layout (single engine Dual, Co-pilot, PIC and multi engine PIC, Co-pilot, P1(U/S), U/T, by day and night), with page totals carried forward. Single engine P1 (U/S) time goes in the PIC column with "P1 (U/S)" in the remarks. Single engine U/T time goes in Dual, and multi engine Dual time goes in U/T. Check with your flying school how they want each entry logged.</p>
+      </section>
+
+      <div id="lb-print"></div>
+      <p class="lb-note">A personal record kept on your device. It does not replace your official logbook or your eGCA records, and it is not approved by the DGCA. Found a problem? <a href="feedback.html">Tell us here</a>.</p>
+    </main>
+
+    <footer class="w-foot">
+      <span>Runway Zero</span>
+      <a href="/glossary.html">Glossary</a>
+      <a href="/lessons/">All lessons</a>
+      <a href="/guides/">Guides</a>
+      <a href="feedback.html">Send feedback or report a problem</a>
+    </footer>
+
+  <script>
+      // NEW badge on the DGCA notices tab (scripts/pages/notices.ts).
+      (function () {
+        var tabs = document.querySelectorAll("a[data-notices-latest]");
+        if (!tabs.length) return;
+        var latest = tabs[0].getAttribute("data-notices-latest"), key = "runway-zero-notices-seen", seen = "";
+        try { seen = localStorage.getItem(key) || ""; } catch (e) {}
+        if (location.pathname.indexOf("/dgca-notices/") === 0) { try { localStorage.setItem(key, latest); } catch (e) {} return; }
+        var age = (Date.now() - new Date(latest + "T00:00:00+05:30").getTime()) / 864e5;
+        if (age > 3 || seen >= latest) return;
+        tabs.forEach(function (a) { a.classList.add("rz-has-new"); a.insertAdjacentHTML("beforeend", ' <span class="rz-new" aria-label="new notices">NEW</span>'); });
+        var m = document.getElementById("w-menu-btn"); if (m) m.classList.add("rz-has-new");
+      })();
+    </script>
+  </body>
+</html>
