@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DGCA CPL Technical General cheat sheet (free, printable)</title>
+    <meta name="description" content="Free printable DGCA CPL Technical General cheat sheet: where students lose marks and how to beat it, memory tricks, formulas in plain words and the key…" />
+    <link rel="canonical" href="https://www.runwayzero.in/ground-school/tg/cheat-sheet/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Runway Zero" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="https://www.runwayzero.in/ground-school/tg/cheat-sheet/" />
+    <meta property="og:title" content="DGCA CPL Technical General cheat sheet (free, printable)" />
+    <meta property="og:description" content="Free printable DGCA CPL Technical General cheat sheet: where students lose marks and how to beat it, memory tricks, formulas in plain words and the key…" />
+    <meta property="og:image" content="https://www.runwayzero.in/img/share/tg.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="DGCA CPL Technical General cheat sheet (free, printable)" />
+    <meta name="twitter:image" content="https://www.runwayzero.in/img/share/tg.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f6f4ee" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <script>
+      try { if (localStorage.getItem("runway-zero-theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}
+    </script>
+    <link rel="stylesheet" crossorigin href="/assets/pwa-CjUqLueR.css">
+    <link rel="stylesheet" crossorigin href="/assets/style-R0yspK_I.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ground School","item":"https://www.runwayzero.in/ground-school.html"},{"@type":"ListItem","position":2,"name":"Technical General","item":"https://www.runwayzero.in/ground-school/tg/"},{"@type":"ListItem","position":3,"name":"Cheat sheet","item":"https://www.runwayzero.in/ground-school/tg/cheat-sheet/"}]}</script>
+  </head>
+  <body class="welcome rz-paper">
+    <header class="w-top">
+      <a class="w-brand" href="/">Runway Zero</a>
+      <button class="w-menu-btn" id="w-menu-btn" type="button" aria-expanded="false" aria-controls="w-nav">Menu</button>
+      <nav aria-label="Page" id="w-nav">
+        <a href="/ground-school.html" aria-current="page">Ground School</a>
+        <a href="/aptitude.html">Cadet aptitude</a>
+        <a href="/#cockpit">Cockpit trainer</a>
+        <a href="/guides/">Guides</a>
+        <a href="/dgca-notices/" data-notices-latest="2026-12-21">DGCA notices</a>
+        <a href="/flight-computer.html">Flight computer</a>
+        <button class="rz-theme-btn rz-install-btn" id="rz-install" type="button" hidden>Install app</button>
+        <button class="rz-theme-btn" id="rz-theme" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main class="gs-main">
+      <nav class="gs-crumbs" aria-label="You are here"><a href="/ground-school.html">Ground School</a> <i>/</i> <a href="/ground-school/tg/">Technical General</a> <i>/</i> <span>Cheat sheet</span></nav>
+      <style>
+  .cs-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin:.4rem 0 1.2rem}
+  .cs-box{border:1px solid var(--rz-line,#d9d4c7);border-radius:12px;padding:1rem 1.1rem;margin:0 0 1rem}
+  .cs-box h2,.cs-facts h2{font-size:1.15rem;margin:0 0 .6rem}
+  .cs-table{width:100%;border-collapse:collapse;font-size:.95rem}
+  .cs-table th,.cs-table td{text-align:left;vertical-align:top;padding:.45rem .5rem;border-top:1px solid var(--rz-line,#d9d4c7)}
+  .cs-table th{border-top:0;font-size:.9rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+  .cs-exam{margin:.7rem 0 0;font-size:.92rem}
+  .cs-tricks li,.cs-traps li{margin:.25rem 0}
+  .cs-x{font-weight:400;color:var(--muted)}
+  .cs-abbrs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.25rem 1.2rem;margin:0}
+  .cs-abbrs div{display:flex;gap:.5rem;align-items:baseline;font-size:.92rem;line-height:1.35}
+  .cs-abbrs dt{font-weight:700;min-width:4.2em;flex:none}
+  .cs-abbrs dd{margin:0}
+  .cs-units{margin:.6rem 0 0;font-size:.9rem}
+  .cs-formulas{padding:0;margin:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:.8rem}
+  .cs-formulas li{border-left:4px solid var(--taxi,#c58a00);padding:.35rem .8rem;background:var(--apron,#f7f4ec);border-radius:0 8px 8px 0}
+  .cs-formulas p{margin:.2rem 0}
+  .cs-say{font-size:1.02rem;line-height:1.45}
+  .cs-eg{font-size:.95rem}
+  .cs-sym{font-size:.9rem;color:var(--muted)}
+  .cs-sym code{font-size:.8rem;white-space:normal;background:none;padding:0}
+  .cs-facts li,.cs-tricks li,.cs-traps li{line-height:1.5}
+  .cs-m{display:inline-block;font-size:.75rem;font-weight:600;padding:0 .35rem;border-radius:6px;border:1px solid currentColor;margin-right:.25rem}
+  .cs-facts{columns:2 320px;column-gap:1.4rem}
+  .cs-facts h2{column-span:all}
+  .cs-mod{break-inside:avoid;margin:0 0 .8rem}
+  .cs-mod h3{font-size:1rem;margin:0 0 .25rem}
+  .cs-mod h3 a{color:inherit;text-decoration:none}
+  .cs-mod ul{margin:0;padding-left:1.1rem}
+  .cs-mod li{margin:.15rem 0;font-size:.93rem}
+  @media print{
+    @page{size:A4;margin:10mm}
+    .w-top,.w-foot,.gs-share,.gs-crumbs,.cs-actions,.gs-notice-web{display:none!important}
+    html,body{background:#fff!important;color:#000!important}
+    .gs-main{padding:0!important;max-width:none!important}
+    body{font-size:9.5pt}
+    h1{font-size:15pt;margin:0 0 2mm}
+    .cs-box{padding:2.5mm 3mm;margin:0 0 3mm;border-color:#999}
+    .cs-struggle{break-inside:avoid}
+    .cs-tricks{columns:2;column-gap:6mm;margin:0;padding-left:4mm}
+    .cs-tricks li,.cs-traps li{font-size:8.4pt;margin:0 0 1mm;break-inside:avoid}
+    .cs-abbr{break-inside:avoid}
+    .cs-abbrs{grid-template-columns:1fr 1fr 1fr;gap:0 4mm}
+    .cs-abbrs div{font-size:7.4pt;line-height:1.25}
+    .cs-abbrs dt{min-width:3.6em}
+    .cs-units{font-size:7.4pt;margin:1mm 0 0}
+    .cs-formulas{grid-template-columns:1fr 1fr;gap:1.5mm 4mm}
+    .cs-formulas li{break-inside:avoid;background:none;border-left-width:2px;padding:0 0 0 2mm}
+    .cs-formulas p{margin:0}
+    .cs-say,.cs-eg{font-size:8.2pt;line-height:1.3}
+    .cs-sym,.cs-sym code{font-size:6.8pt}
+    .cs-x{font-size:.95em}
+    .cs-table td,.cs-table th{font-size:8.4pt!important;line-height:1.3}
+    .gs-lead{font-size:9pt!important;margin:0 0 2mm}
+    .gs-kicker{font-size:7.5pt!important;margin:0}
+    .cs-facts{margin-top:1mm}
+    .cs-box h2,.cs-facts h2{font-size:11pt;margin:0 0 1.5mm}
+    .cs-table,.cs-mod li,.cs-exam{font-size:8.4pt}
+    .cs-mod li{margin:0 0 .6mm}
+    .cs-table th,.cs-table td{padding:1mm 1.5mm}
+    .cs-facts{columns:2;column-gap:6mm}
+    .cs-mod{margin:0 0 2.5mm}
+    .cs-mod h3{font-size:9.5pt}
+    a{color:#000!important}
+  }
+</style>
+      <section class="gs-head">
+        <p class="gs-kicker">DGCA CPL Technical General · Cheat sheet</p>
+        <h1>Technical General cheat sheet</h1>
+        <p class="gs-share"><a class="gs-share-wa" href="https://wa.me/?text=DGCA%20CPL%20Technical%20General%20cheat%20sheet%20(free%2C%20printable)%2C%20free%20on%20Runway%20Zero%3A%0Ahttps%3A%2F%2Fwww.runwayzero.in%2Fground-school%2Ftg%2Fcheat-sheet%2F" target="_blank" rel="noopener" data-share="whatsapp"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Share on WhatsApp</a><button type="button" class="gs-share-btn" data-share="native" hidden>Share</button><button type="button" class="gs-share-btn" data-share="copy">Copy link</button></p>
+        <p class="gs-lead">Systems, engines, electrics and principles of flight: the facts and formulas Technical General keeps asking. 115 short lines. Every abbreviation is written out the first time it appears in each box, and listed below. Formulas are put in plain words, each with a worked example.</p>
+      </section>
+      <p class="cs-actions"><button class="w-btn w-btn-main" type="button" onclick="window.print()">Print or save as PDF</button><a class="w-btn w-btn-quiet" href="/ground-school/tg/">All Technical General notes</a><a class="w-btn w-btn-quiet" href="/ground-school.html#/tg/mock">Take a mock</a></p>
+      
+      <section class="cs-box cs-abbr">
+        <h2>Abbreviations on this sheet</h2>
+        <dl class="cs-abbrs"><div><dt>AC</dt><dd>alternating current; aerodynamic centre</dd></div><div><dt>AoA</dt><dd>angle of attack</dd></div><div><dt>CG</dt><dd>centre of gravity</dd></div><div><dt>CL</dt><dd>lift coefficient</dd></div><div><dt>CLmax</dt><dd>maximum lift coefficient</dd></div><div><dt>CP</dt><dd>centre of pressure</dd></div><div><dt>CSD</dt><dd>constant speed drive</dd></div><div><dt>CSU</dt><dd>constant speed unit</dd></div><div><dt>EGT</dt><dd>exhaust gas temperature</dd></div><div><dt>HP</dt><dd>high pressure</dd></div><div><dt>IDG</dt><dd>integrated drive generator</dd></div><div><dt>ISA</dt><dd>International Standard Atmosphere</dd></div><div><dt>L/D</dt><dd>lift to drag ratio</dd></div><div><dt>LP</dt><dd>low pressure</dd></div><div><dt>MAP</dt><dd>manifold absolute pressure</dd></div><div><dt>NiCad</dt><dd>nickel-cadmium</dd></div><div><dt>OAT</dt><dd>outside air temperature</dd></div><div><dt>PTU</dt><dd>power transfer unit</dd></div><div><dt>RAT</dt><dd>ram air turbine</dd></div><div><dt>SG</dt><dd>specific gravity</dd></div><div><dt>SL</dt><dd>sea level</dd></div><div><dt>TDC</dt><dd>top dead centre</dd></div><div><dt>TUC</dt><dd>time of useful consciousness</dd></div><div><dt>VA</dt><dd>design manoeuvring speed</dd></div><div><dt>VMCA</dt><dd>minimum control speed in the air</dd></div><div><dt>VMD</dt><dd>minimum drag speed</dd></div><div><dt>Vs</dt><dd>stall speed</dd></div></dl>
+        <p class="cs-units"><b>Units:</b> ft = feet · kt = knots (nautical miles per hour) · kg = kilograms · lb = pounds · kW = kilowatts · psi = pounds per square inch · rpm = revolutions per minute · Hz = hertz (cycles per second)</p>
+      </section>
+      
+      <section class="cs-box cs-struggle">
+        <h2>Where students lose marks, and how to beat it</h2>
+        <table class="cs-table"><thead><tr><th>The trap</th><th>What to do</th></tr></thead><tbody><tr><td>A very wide syllabus: airframe and systems, engines, electrics and principles of flight all in one paper.</td><td>Study one system at a time and draw it from memory in the order things flow: tank to engine, pump to jack, generator to bus bar.</td></tr><tr><td>Questions are often built around a failure or an odd indication, not normal operation.</td><td>For every system, ask &quot;what does the pilot see if this part fails?&quot; For example, a broken P-lead leaves the magneto live.</td></tr><tr><td>Engines, piston and gas turbine, are a big part of the paper, with many look-alike terms.</td><td>Learn the engine modules early and keep pairs apart: detonation and pre-ignition, hot start and hung start, stall and surge.</td></tr><tr><td>Principles of flight is about relationships: drag with speed, stall speed with weight and bank, lift with speed.</td><td>Sketch each curve from memory (the drag U-curve, Vs <span class="cs-x">(stall speed)</span> x √n) and say what moves it up or down.</td></tr></tbody></table>
+        <p class="cs-exam">The paper: pass mark <b>70%</b>, no negative marking, so never leave a question blank. Our mocks use 50 questions in 120 minutes.</p>
+      </section>
+      <section class="cs-box cs-fbox"><h2>Formulas in plain words</h2><ol class="cs-formulas"><li><p class="cs-say"><b>Design ultimate load</b> = design limit load × 1.5 (the safety factor)</p><p class="cs-eg"><b>Example:</b> Limit load 3.8 g: ultimate load 3.8 × 1.5 = <b>5.7 g</b>.</p><p class="cs-sym">Module 1</p></li><li><p class="cs-say"><b>Aquaplaning speed (knots)</b> = 9 × √(tyre pressure in pounds per square inch)</p><p class="cs-eg"><b>Example:</b> Tyres at 100 psi: 9 × 10 = <b>90 kt</b>.</p><p class="cs-sym">Module 2</p></li><li><p class="cs-say"><b>Pressure</b> = force ÷ area, so <b>force</b> = pressure × area</p><p class="cs-eg"><b>Example:</b> 3,000 psi on a piston of 2 square inches: <b>6,000 lb</b> of force.</p><p class="cs-sym">Module 4</p></li><li><p class="cs-say"><b>Volts</b> = amps × ohms (resistance). So amps = volts ÷ ohms, and ohms = volts ÷ amps</p><p class="cs-eg"><b>Example:</b> 28 volts across 7 ohms: 28 ÷ 7 = <b>4 amps</b>.</p><p class="cs-sym">Module 8</p></li><li><p class="cs-say"><b>Power (watts)</b> = volts × amps = amps² × ohms = volts² ÷ ohms</p><p class="cs-eg"><b>Example:</b> 28 volts × 4 amps = <b>112 watts</b>.</p><p class="cs-sym">Module 8</p></li><li><p class="cs-say"><b>Root mean square (the 'working' value of AC <span class="cs-x">(alternating current)</span>)</b> = 0.707 × peak. <b>Peak</b> = 1.414 × root mean square</p><p class="cs-eg"><b>Example:</b> 115 volts root mean square: peak ≈ 115 × 1.414 ≈ <b>163 volts</b>.</p><p class="cs-sym">Module 9</p></li><li><p class="cs-say"><b>Frequency (hertz)</b> = revolutions per minute × number of pole pairs ÷ 60</p><p class="cs-eg"><b>Example:</b> 6,000 rpm with 4 pole pairs: 6,000 × 4 ÷ 60 = <b>400 Hz</b>.</p><p class="cs-sym">Module 9</p></li><li><p class="cs-say"><b>Transformer</b>: secondary volts ÷ primary volts = secondary turns ÷ primary turns</p><p class="cs-eg"><b>Example:</b> 200 volts in, 500 turns in, 100 turns out: 200 × 100 ÷ 500 = <b>40 volts</b> out.</p><p class="cs-sym">Module 9</p></li><li><p class="cs-say"><b>Compression ratio</b> = (swept volume + clearance volume) ÷ clearance volume</p><p class="cs-eg"><b>Example:</b> Swept 450 cc, clearance 50 cc: 500 ÷ 50 = <b>10 : 1</b>.</p><p class="cs-sym">Module 10</p></li><li><p class="cs-say"><b>Propeller efficiency</b> = thrust power ÷ shaft power, where thrust power = thrust × true airspeed</p><p class="cs-eg"><b>Example:</b> 80 kW of thrust power from 100 kW at the shaft: <b>80%</b>.</p><p class="cs-sym">Module 12</p></li><li><p class="cs-say"><b>Jet thrust</b> = mass of air per second × (jet speed − aircraft speed), plus any pressure thrust at the nozzle</p><p class="cs-eg"><b>Example:</b> 50 kg/s, jet 400 m/s, aircraft 200 m/s: 50 × 200 = <b>10,000 newtons</b>.</p><p class="cs-sym">Module 13</p></li><li><p class="cs-say"><b>Propulsive efficiency</b> = 2 × aircraft speed ÷ (aircraft speed + jet speed)</p><p class="cs-eg"><b>Example:</b> Aircraft 200 m/s, jet 400 m/s: 400 ÷ 600 ≈ <b>67%</b>.</p><p class="cs-sym">Module 13</p></li><li><p class="cs-say"><b>Continuity</b>: area × speed stays the same along a tube (at low speed)</p><p class="cs-eg"><b>Example:</b> The tube narrows to half the area: the air goes <b>twice as fast</b>.</p><p class="cs-sym">Module 16</p></li><li><p class="cs-say"><b>Bernoulli</b>: static pressure + dynamic pressure (½ × air density × speed²) = total (pitot) pressure, which stays the same</p><p class="cs-eg"><b>Example:</b> Air speeds up over the wing, so dynamic pressure rises and <b>static pressure falls</b>.</p><p class="cs-sym">Module 16</p></li><li><p class="cs-say"><b>Lift</b> = lift coefficient × ½ × air density × speed² × wing area</p><p class="cs-eg"><b>Example:</b> Double the speed, everything else the same: lift <b>× 4</b>.</p><p class="cs-sym">Module 16</p></li><li><p class="cs-say"><b>Same lift, new lift coefficient</b>: new speed = old speed × √(old lift coefficient ÷ new lift coefficient). <b>Same lift coefficient, new weight</b>: new speed = old speed × √(new weight ÷ old weight)</p><p class="cs-eg"><b>Example:</b> Weight up 21% (× 1.21): √1.21 = 1.1, so the speed goes up <b>10%</b>.</p><p class="cs-sym">Module 16</p></li><li><p class="cs-say"><b>Stall speed in a turn</b> = level stall speed × √(load factor). <b>Load factor</b> = 1 ÷ cos(bank angle)</p><p class="cs-eg"><b>Example:</b> 60° bank: load factor 2, √2 ≈ 1.41. Stall speed 50 kt becomes about <b>71 kt</b>.</p><p class="cs-sym">Module 18</p></li><li><p class="cs-say"><b>Stall speed</b> = √(2 × weight ÷ (air density × wing area × maximum lift coefficient)). Stall speed goes with √(weight)</p><p class="cs-eg"><b>Example:</b> Weight × 1.44: stall speed × √1.44 = <b>× 1.2</b>.</p><p class="cs-sym">Module 18</p></li><li><p class="cs-say"><b>Speed of sound (knots)</b> = 38.95 × √(temperature in kelvin). <b>Mach number</b> = true airspeed ÷ speed of sound</p><p class="cs-eg"><b>Example:</b> Sea level in the standard atmosphere, 15°C = 288.15 K: 38.95 × 16.98 ≈ <b>661 kt</b>.</p><p class="cs-sym">Module 19</p></li><li><p class="cs-say"><b>Turn radius</b> = speed² ÷ (g × tan(bank)). <b>Rate of turn</b> = g × tan(bank) ÷ speed</p><p class="cs-eg"><b>Example:</b> Double the speed at the same bank: radius <b>× 4</b>, rate of turn <b>halves</b>.</p><p class="cs-sym">Module 21</p></li></ol></section>
+      <section class="cs-box"><h2>Memory tricks</h2><ul class="cs-tricks"><li>Tabs work backwards: tab down, surface up. Move the trim wheel the way you are pushing or pulling and the force goes away.</li><li>Constant volume pump: needs a cut-out. Constant pressure pump: makes its own pressure, gives only the flow asked for.</li><li>Carb heat on: rpm drops then rises = there was ice. Rpm drops and stays down = no ice.</li><li>Power up: prop then throttle. Power down: throttle then prop. Keep the rpm up whenever the manifold pressure is up.</li><li>VA <span class="cs-x">(design manoeuvring speed)</span> goes down as the aircraft gets lighter: a lighter aircraft stalls at a lower speed, so it can be overstressed at a lower speed too.</li></ul></section>
+      
+      <section class="cs-facts"><h2>Key facts, module by module</h2><section class="cs-mod"><h3><a href="/ground-school/tg/1-airframe-structure-and-loads/">1. Airframe Structure and Loads</a></h3><ul><li>Tie resists <b>tension</b>. Strut resists <b>compression</b>. Rivets take <b>shear</b>.</li><li><b>Ultimate load = limit load x 1.5</b>. Must not break at ultimate load.</li><li><b>Safe life</b>: replaced at a set life. <b>Fail safe</b>: more than one load path. <b>Damage tolerant</b>: load spread, cracks found at inspection.</li><li>Most aircraft: <b>semi-monocoque</b> (stressed skin). Monocoque: skin takes all the load.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/2-landing-gear-wheels-tyres-and-brakes/">2. Landing Gear, Wheels, Tyres and Brakes</a></h3><ul><li>Oleo: <b>gas is the spring</b>, <b>oil through an orifice damps</b>.</li><li><b>Three green</b> = down and locked. <b>Red</b> = in transit or disagree.</li><li>Tyres: <b>nitrogen</b>, checked <b>cold</b>. Loaded +4%, hot after landing +10%.</li><li><b>Aquaplaning speed = 9 √P</b> (kt). Non-rotating tyre: lower speed.</li><li>Hot brakes: approach from the <b>front or rear</b>. Fire: <b>dry powder</b>.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/3-flight-control-systems/">3. Flight Control Systems</a></h3><ul><li>Ailerons: <b>roll</b> about the <b>longitudinal</b> axis. Elevator: <b>pitch</b> about the <b>lateral</b> axis. Rudder: <b>yaw</b> about the <b>normal</b> axis.</li><li>Reversible: pilot feels part of the load. <b>Irreversible</b>: no feedback, needs <b>artificial feel</b>.</li><li>Trim tab moves <b>opposite</b> to the surface.</li><li>Slats: higher stalling angle. Flaps: more lift. <b>Ground spoilers</b>: dump lift on landing.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/4-hydraulics-and-pneumatics/">4. Hydraulics and Pneumatics</a></h3><ul><li><b>Pascal</b>: pressure in a closed liquid acts equally in all directions. <b>Force = pressure x area</b>.</li><li>Mineral fluid: <b>red</b>, synthetic rubber seals. Skydrol: <b>purple</b>, <b>butyl</b> seals. Never mix.</li><li>Accumulator: <b>nitrogen precharge</b>. Damps surges, stores pressure, emergency reserve. Check precharge with fluid pressure <b>off</b>.</li><li><b>PTU <span class="cs-x">(power transfer unit)</span></b>: one system powers another, no fluid mixes. <b>RAT <span class="cs-x">(ram air turbine)</span></b>: emergency power.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/5-air-conditioning-and-pressurisation/">5. Air Conditioning and Pressurisation</a></h3><ul><li>Air cycle machine: heat exchangers, compressor, then <b>expansion through the turbine</b> cools the air. Turbine drives the compressor.</li><li>Max cabin altitude <b>8,000 ft</b>. Max differential about <b>8 to 9 psi</b>, set by fuselage strength.</li><li>Outflow valve <b>closes</b>: cabin pressure up, cabin altitude down.</li><li>Cabin altitude warning about <b>10,000 ft</b>. Pax masks drop about <b>14,000 ft</b>.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/6-ice-and-rain-protection/">6. Ice and Rain Protection</a></h3><ul><li>Ice: lift down, drag up, <b>stall speed up</b>, stall angle down, weight up.</li><li>Anti-icing <b>prevents</b>. De-icing <b>removes</b>.</li><li>Boots: <b>de-icing</b>, inflate in cycles, held flat by <b>suction</b>. Turboprops and twins.</li><li>Vibrating rod detector: ice <b>lowers the frequency</b>.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/7-fuel-systems/">7. Fuel Systems</a></h3><ul><li><b>Baffles</b>: stop surging. <b>Vents</b>: keep the tank near outside pressure, stop collapse or burst.</li><li>Booster pumps: <b>centrifugal</b>, in the tank, stop <b>vapour lock</b> and cavitation.</li><li><b>Capacitance</b> gauging measures <b>mass</b>. <b>Dripsticks</b>: manual check.</li><li><b>Jet A-1 freezes about -47°C</b>. Jet B: wide cut, more volatile. Avgas 100LL: blue.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/8-dc-electrics/">8. DC Electrics</a></h3><ul><li>Voltmeter in <b>parallel</b>, ammeter in <b>series</b>.</li><li>Series: add resistances, same current. <b>Parallel</b>: 1/R adds, same voltage, smaller total.</li><li>Lead acid: <b>2 V</b> cell, sulphuric acid, SG <span class="cs-x">(specific gravity)</span> <b>1.27</b> charged. Neutralise with <b>sodium bicarbonate</b>.</li><li>NiCad <span class="cs-x">(nickel-cadmium)</span>: <b>1.2 V</b> cell, potassium hydroxide, SG no guide. <b>Thermal runaway</b>. Neutralise with <b>boric acid</b>.</li><li><b>Reverse current cut-out</b>: stops the battery discharging through the generator.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/9-ac-electrics-and-basic-logic/">9. AC Electrics and Basic Logic</a></h3><ul><li>Aircraft AC <span class="cs-x">(alternating current)</span>: <b>115 V, 400 Hz, three phase</b> (200 V between phases). 400 Hz: lighter motors and transformers.</li><li>Inductor: current <b>lags</b>. Capacitor: current <b>leads</b> (CIVIL).</li><li><b>CSD <span class="cs-x">(constant speed drive)</span></b> keeps generator speed and frequency constant. <b>IDG <span class="cs-x">(integrated drive generator)</span></b> = CSD + generator.</li><li>Paralleling: match <b>voltage, frequency, phase sequence</b>, and be in phase.</li><li>AND: all 1. OR: any 1. NOT: inverts. NAND: 0 only when all 1. NOR: 1 only when all 0. XOR: inputs differ.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/10-piston-engines/">10. Piston Engines</a></h3><ul><li>Four strokes: induction, compression, power, exhaust. <b>720°</b> of crank, camshaft at <b>half</b> speed.</li><li>Valve <b>lead</b>: opens early. <b>Lag</b>: closes late. <b>Overlap</b>: both open round <b>TDC <span class="cs-x">(top dead centre)</span></b>.</li><li>Oil pressure within <b>30 seconds</b> of start, or shut down.</li><li>Switch OFF <b>earths</b> the P-lead. <b>Broken P-lead = live magneto</b>.</li><li>Mag check: small drop on each. <b>No drop</b> = broken P-lead or switch fault.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/11-piston-engine-fuel-mixture-and-supercharging/">11. Piston Engine Fuel, Mixture and Supercharging</a></h3><ul><li><b>Detonation</b>: explosion after the spark. Low grade, lean, hot, high MAP <span class="cs-x">(manifold absolute pressure)</span> at low rpm. Cure: <b>richen, reduce power</b>.</li><li><b>Pre-ignition</b>: hot spot lights it <b>before</b> the spark.</li><li><b>15 : 1</b> chemically correct. <b>12.5 : 1</b> best power. About <b>16 : 1</b> best economy.</li><li>Carb ice: <b>-10 to +30°C</b>, high humidity, <b>low power</b>. Fixed pitch: <b>rpm falls</b>. CSU <span class="cs-x">(constant speed unit)</span>: <b>MAP falls</b>.</li><li>Turbocharger: exhaust driven. <b>Waste gate closed = more boost</b>. <b>Critical altitude</b>: waste gate fully closed.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/12-propellers/">12. Propellers</a></h3><ul><li><b>Blade angle = helix angle + AoA <span class="cs-x">(angle of attack)</span></b>. Blade angle: chord to plane of rotation.</li><li>Fine pitch: take-off, climb. Coarse pitch: cruise.</li><li>CSU <span class="cs-x">(constant speed unit)</span>: rpm high, blades go <b>coarser</b>. Throttle sets <b>MAP <span class="cs-x">(manifold absolute pressure)</span></b>, propeller lever sets <b>rpm</b>.</li><li><b>Windmilling</b>: most drag. <b>Feathered</b> (about 90°): least drag, propeller stopped.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/13-gas-turbine-engines/">13. Gas Turbine Engines</a></h3><ul><li>Newton's <b>third law</b>. <b>Brayton cycle</b>: combustion at <b>constant pressure</b>, all strokes continuous.</li><li>Twin spool: <b>N1</b> = LP (fan), <b>N2</b> = HP <span class="cs-x">(high pressure)</span>.</li><li><b>Stall</b>: blade AoA <span class="cs-x">(angle of attack)</span> wrong. <b>Surge</b>: total breakdown of flow, bang, high EGT <span class="cs-x">(exhaust gas temperature)</span>. Close the lever <b>slowly</b>.</li><li>Highest pressure: compressor outlet. Highest temperature: combustion. Highest velocity: nozzle.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/14-gas-turbine-systems-apu-and-rat/">14. Gas Turbine Systems, APU and RAT</a></h3><ul><li><b>Hot start</b>: EGT <span class="cs-x">(exhaust gas temperature)</span> too high, fuel off. <b>Hung start</b>: stuck below idle. <b>Wet start</b>: no light-up, <b>dry motor</b>.</li><li>Air starter turns <b>N2</b>. Fuel and ignition at about <b>15 to 25% N2</b>. Starter cuts out about <b>50%</b>.</li><li><b>Flat rated</b>: constant thrust up to a set OAT <span class="cs-x">(outside air temperature)</span>, then falls as EGT hits its limit.</li><li><b>RAT <span class="cs-x">(ram air turbine)</span></b>: drops out automatically if engines or power are lost. Hydraulic and electric. Needs airspeed.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/15-emergency-equipment-fire-and-oxygen/">15. Emergency Equipment, Fire and Oxygen</a></h3><ul><li>TUC <span class="cs-x">(time of useful consciousness)</span>: <b>18,000 ft 30 min</b>, <b>25,000 ft 3 to 5 min</b>, <b>35,000 ft 30 to 45 s</b>, <b>45,000 ft ~12 s</b>.</li><li>Chemical generators: <b>sodium chlorate</b>, about <b>15 minutes</b>, hot, cannot be stopped.</li><li>Water: <b>Class A only</b>. CO₂: electrical, liquid. <b>Dry powder</b>: wheel and brake fires. <b>Halon</b>: all types.</li><li>Evacuation <b>90 seconds</b>, half the exits. Life jackets: inflate <b>outside</b>.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/16-airflow-aerofoils-and-lift/">16. Airflow, Aerofoils and Lift</a></h3><ul><li><b>Continuity</b>: narrower, faster. <b>Bernoulli</b>: faster, lower static pressure. Static + dynamic = constant.</li><li><b>AoA <span class="cs-x">(angle of attack)</span></b>: chord to relative airflow. <b>Incidence</b>: chord to longitudinal axis, fixed.</li><li><b>L = CL <span class="cs-x">(lift coefficient)</span> ½ρV² S</b>. Double the speed: <b>four times</b> the lift.</li><li>CP <span class="cs-x">(centre of pressure)</span> moves <b>forward</b> as AoA increases (until the stall). <b>AC <span class="cs-x">(aerodynamic centre)</span></b> at about <b>25%</b> chord.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/17-drag-and-ground-effect/">17. Drag and Ground Effect</a></h3><ul><li>Parasite drag goes with <b>V²</b>. Induced drag with <b>1/V²</b>.</li><li>Induced drag up with <b>weight</b>, <b>low speed</b>, high AoA <span class="cs-x">(angle of attack)</span>, turns. Down with <b>high aspect ratio</b>, elliptical, winglets.</li><li><b>VMD <span class="cs-x">(minimum drag speed)</span></b>: induced = parasite, best <b>L/D <span class="cs-x">(lift to drag ratio)</span></b>, best glide range.</li><li>Ground effect (within one span): <b>less induced drag</b>, more lift, lower stalling angle, <b>float</b>.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/18-stall-and-high-lift-devices/">18. Stall and High Lift Devices</a></h3><ul><li>Stall at the <b>critical AoA <span class="cs-x">(angle of attack)</span></b> (~15 to 16°), at <b>any speed or attitude</b>.</li><li><b>Vs <span class="cs-x">(stall speed)</span> turn = Vs x √n</b>. n = 1/cos bank. 60°: n = 2, Vs x <b>1.41</b>.</li><li>Stall speed up: weight, load factor, <b>forward CG <span class="cs-x">(centre of gravity)</span></b>, ice. Down: flaps, power, aft CG.</li><li>Flaps: CLmax <span class="cs-x">(maximum lift coefficient)</span> up, <b>stalling angle down</b>, nose lower. <b>Slats</b>: stalling angle <b>up</b>, nose higher.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/19-high-speed-flight/">19. High Speed Flight</a></h3><ul><li>Speed of sound depends <b>only on temperature</b>. <b>a = 38.95 √T(K)</b>. ISA <span class="cs-x">(International Standard Atmosphere)</span> SL <span class="cs-x">(sea level)</span> <b>661 kt</b>.</li><li><b>Mcrit</b>: free stream Mach when the flow first reaches <b>M 1</b> somewhere.</li><li><b>Mach tuck</b>: CP <span class="cs-x">(centre of pressure)</span> moves aft, nose drops. Cure: <b>Mach trim</b>.</li><li><b>Coffin corner</b>: low and high speed buffet meet. 1.3 g buffet margin.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/20-stability/">20. Stability</a></h3><ul><li>Static: <b>first tendency</b>. Dynamic: <b>over time</b> (damped, undamped, divergent).</li><li>CG <span class="cs-x">(centre of gravity)</span> must be <b>ahead of the neutral point</b>. Static margin = CG to neutral point.</li><li><b>Spiral instability</b>: strong directional, weak lateral.</li><li><b>Dutch roll</b>: strong lateral, weak directional. <b>Yaw damper</b>. Worse at <b>altitude</b>.</li></ul></section><section class="cs-mod"><h3><a href="/ground-school/tg/21-control-flight-envelope-and-flight-mechanics/">21. Control, Flight Envelope and Flight Mechanics</a></h3><ul><li>Adverse yaw: down aileron, more induced drag. Cures: <b>differential</b>, <b>Frise</b>, spoilers, interconnect.</li><li>Limit loads: normal <b>+3.8 / -1.52</b>, utility +4.4, aerobatic +6, transport <b>+2.5</b>.</li><li>Glide angle depends on <b>L/D <span class="cs-x">(lift to drag ratio)</span> only</b>. Weight: same distance, higher speed.</li><li>Engine out: yaw and roll <b>towards the dead engine</b>. Critical engine: <b>left</b> for clockwise props.</li><li><b>VMCA <span class="cs-x">(minimum control speed in the air)</span></b>: max 5° bank, full rudder. Higher with aft CG <span class="cs-x">(centre of gravity)</span>, max power, windmilling prop, low altitude.</li></ul></section></section>
+      <p class="gs-notice"><b>For learning only.</b> A summary of our notes, written in our own words from the DGCA syllabus. Read the full notes for the detail, and check the current rules. Found a mistake? <a href="/feedback.html">Tell us here</a>.</p>
+    </main>
+
+    <footer class="w-foot">
+      <span>Runway Zero</span>
+      <a href="/glossary.html">Glossary</a>
+      <a href="/lessons/">All lessons</a>
+      <a href="/guides/">Guides</a>
+      <a href="/logbook.html">Pilot logbook</a>
+      <a href="/guides/how-to-become-a-pilot-in-india/">How to become a pilot</a>
+      <a href="/guides/dgca-exam-dates/">DGCA exam dates</a>
+      <a href="/guides/dgca-exam-fees/">DGCA exam fees</a>
+      <a href="/guides/dgca-class-1-medical/">DGCA medical</a>
+      <a href="/credits/">Credits and licences</a>
+      <a href="/feedback.html">Send feedback or report a mistake</a>
+    </footer>
+    <script>
+      // Dark mode and the phone menu, without the app.
+      (function () {
+        var r = document.documentElement, t = document.getElementById("rz-theme");
+        function label() { t.textContent = r.dataset.theme === "dark" ? "Light mode" : "Dark mode"; }
+        t.addEventListener("click", function () {
+          if (r.dataset.theme === "dark") delete r.dataset.theme; else r.dataset.theme = "dark";
+          try { localStorage.setItem("runway-zero-theme", r.dataset.theme === "dark" ? "dark" : "light"); } catch (e) {}
+          label();
+        });
+        label();
+        var top = document.querySelector(".w-top"), b = document.getElementById("w-menu-btn");
+        function fit() { top.classList.remove("compact"); if (innerWidth > 760 && top.scrollWidth > top.clientWidth + 1) top.classList.add("compact"); }
+        fit(); addEventListener("resize", fit); if (document.fonts) document.fonts.ready.then(fit);
+        function open(o) { top.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); b.textContent = o ? "Close" : "Menu"; }
+        b.addEventListener("click", function (e) { e.stopPropagation(); open(!top.classList.contains("open")); });
+        document.addEventListener("click", function (e) { if (!top.contains(e.target)) open(false); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") open(false); });
+        // Share row: the phone's own share sheet where there is one, copy link, and a count of shares.
+        var sh = document.querySelector(".gs-share");
+        if (sh) {
+          var nat = sh.querySelector('[data-share="native"]'), cp = sh.querySelector('[data-share="copy"]');
+          var info = { title: document.title, url: location.href.split("#")[0] };
+          var counted = function (how) { try { window.goatcounter && window.goatcounter.count({ path: "share-" + how + location.pathname, title: "Shared (" + how + ")", event: true }); } catch (e) {} };
+          if (navigator.share) { nat.hidden = false; nat.addEventListener("click", function () { navigator.share(info).then(function () { counted("native"); }).catch(function () {}); }); }
+          cp.addEventListener("click", function () {
+            var done = function () { cp.textContent = "Link copied"; setTimeout(function () { cp.textContent = "Copy link"; }, 2000); counted("copy"); };
+            if (navigator.clipboard) navigator.clipboard.writeText(info.url).then(done, function () {}); else { window.prompt("Copy this link", info.url); }
+          });
+          sh.querySelector('[data-share="whatsapp"]').addEventListener("click", function () { counted("whatsapp"); });
+        }
+        // Offline worker and the "Install app" button (see src/shell/pwa.ts).
+        if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(function () {});
+        var ib = document.getElementById("rz-install"), offer = null;
+        window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); offer = e; ib.hidden = false; });
+        ib.addEventListener("click", function () { if (offer) { offer.prompt(); offer = null; ib.hidden = true; } });
+        window.addEventListener("appinstalled", function () { ib.hidden = true; });
+      })();
+    </script>
+    <script data-goatcounter="https://runwayzero.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+      // NEW badge on the DGCA notices tab (scripts/pages/notices.ts).
+      (function () {
+        var tabs = document.querySelectorAll("a[data-notices-latest]");
+        if (!tabs.length) return;
+        var latest = tabs[0].getAttribute("data-notices-latest"), key = "runway-zero-notices-seen", seen = "";
+        try { seen = localStorage.getItem(key) || ""; } catch (e) {}
+        if (location.pathname.indexOf("/dgca-notices/") === 0) { try { localStorage.setItem(key, latest); } catch (e) {} return; }
+        var age = (Date.now() - new Date(latest + "T00:00:00+05:30").getTime()) / 864e5;
+        if (age > 3 || seen >= latest) return;
+        tabs.forEach(function (a) { a.classList.add("rz-has-new"); a.insertAdjacentHTML("beforeend", ' <span class="rz-new" aria-label="new notices">NEW</span>'); });
+        var m = document.getElementById("w-menu-btn"); if (m) m.classList.add("rz-has-new");
+      })();
+    </script>
+  </body>
+</html>
